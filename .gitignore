@@ -12,6 +12,8 @@ wheels/
 media/
 
 src/physi/curricular/mathematics_methods_ii_lab_01
+src/physi/curricular/mathematics_methods_ii_lab_02
+src/physi/curricular/mathematics_methods_ii_lab_03
 
 *.npy
 *.npz
